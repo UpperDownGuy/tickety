@@ -1,8 +1,9 @@
 {
   "expo": {
     "name": "Tickety",
-    "slug": "Tickety",
+    "slug": "tickety",
     "version": "1.0.0",
+    "scheme": "tickety",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -20,6 +21,20 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "1d5452c0-c4b1-4360-bc18-f85ce39230ff"
+      }
+    },
+    "owner": "itsalexander91"
   }
 }
